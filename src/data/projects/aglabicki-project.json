@@ -1,0 +1,10 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Ashley",
+  "projectTitle": "Concert Finder",
+  "description": "Find concerts, recheck a watchlist for verified changes, and plan an outing with a clear cost breakdown, departure time, and tentative calendar file. Source dates, personal estimates, and unknowns stay visible.",
+  "projectType": ["Workflow"],
+  "projectUrl": "https://aglabicki.github.io/concert-finder/",
+  "githubUrl": "https://github.com/aglabicki/concert-finder",
+  "tags": ["Node.js", "AI workflow", "BPMN", "iCalendar"]
+}
