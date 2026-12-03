@@ -1,0 +1,10 @@
+{
+  "assignment": "Final Project",
+  "studentName": "William Huddleston",
+  "projectTitle": "Mise en Place",
+  "description": "A study site for SI 212's 36 workflow words, set in a restaurant kitchen. Scroll through one dinner order to see each word happen, then work a 12-ticket picture quiz that brings back the words you missed.",
+  "projectType": ["Web App"],
+  "projectUrl": "https://mise-en-place-ten-phi.vercel.app",
+  "projectImage": "whuddd-project.png",
+  "tags": ["React", "Vite", "Vercel", "Codex"]
+}
