@@ -1,0 +1,10 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Francesc",
+  "projectTitle": "Movie Night Mixer",
+  "description": "A film club's shared movie ballot, now with member ratings and reviews of watched movies and scheduled movie nights with RSVPs. The mixer picks tonight's movie from the votes of the people who are actually coming, and learns the club's taste from its average ratings.",
+  "projectType": ["Web App"],
+  "projectUrl": "https://movie-night-mixer-fllop.onrender.com",
+  "projectImage": "fllop-pixel-ps3.png",
+  "tags": ["React", "Express", "Postgres", "GitHub OAuth", "Render", "Neon"]
+}
