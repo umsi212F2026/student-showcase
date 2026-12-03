@@ -1,0 +1,8 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Daniel Sun",
+  "projectTitle": "Philadelphia Housing Access",
+  "description": "Explore how much Philadelphia housing is within a chosen walk or drive of a SEPTA stop or public park. Compare a specific destination with an entire category and see which housing types are within reach.",
+  "projectType": ["Web App", "Data Visualization"],
+  "projectUrl": "https://philadelphia-housing-access.promisingwatermelon1.chatgpt.site/"
+}
