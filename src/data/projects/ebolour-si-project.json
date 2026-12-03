@@ -1,0 +1,16 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Elliot Bolour",
+  "projectTitle": "Space Mission Tracker",
+  "description": "Follow real space launches, save missions to a personal watchlist and get in-app reminders and delay alerts. Export launch times to your calendar and check past results.",
+  "projectType": [
+    "Web App"
+  ],
+  "projectUrl": "https://space-mission-tracker-h6rw.onrender.com",
+  "tags": [
+    "React",
+    "Express",
+    "Postgres",
+    "Google OAuth"
+  ]
+}
