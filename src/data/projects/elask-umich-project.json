@@ -1,0 +1,9 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Emily Lask",
+  "projectTitle": "Weekly Mediterranean Meal Planner",
+  "description": "Creates five days of Mediterranean-style meals from groceries on hand, with a flexible weekly schedule and a consolidated shopping checklist.",
+  "projectType": ["Web App"],
+  "projectUrl": "https://elask-umich.github.io/mediterranean-meal-planner/",
+  "githubUrl": "https://github.com/elask-umich/mediterranean-meal-planner"
+}
