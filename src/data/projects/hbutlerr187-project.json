@@ -1,0 +1,9 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Henry Butler-Madey",
+  "projectTitle": "NFL Standings Tracker",
+  "description": "Pick winners for upcoming NFL games and see how those results change a team's playoff chances. The same scenario updates a projected first-round draft board with verified pick trades.",
+  "projectType": ["Web App", "Simulation"],
+  "projectUrl": "https://nfl-standings-api.onrender.com",
+  "tags": ["React", "Express", "Postgres"]
+}
