@@ -1,0 +1,19 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Zach",
+  "projectTitle": "Coordinator Duel",
+  "description": "Call the offense or defense in a five-drive football duel against a friend or the CPU. Play locally or online, choose formations and coverages, or unleash horses, elephants and explosive powers in Bonanza mode.",
+  "projectType": [
+    "Web App",
+    "Simulation"
+  ],
+  "projectUrl": "https://coordinator-duel.vercel.app/",
+  "projectImage": "zachsw-cyber-project.png",
+  "tags": [
+    "JavaScript",
+    "Node.js",
+    "PostgreSQL",
+    "Google OAuth",
+    "Vercel"
+  ]
+}
