@@ -1,0 +1,18 @@
+{
+  "assignment": "Final Project",
+  "studentName": "dkleiner16",
+  "projectTitle": "Aventura Lakes: Rain & Runoff",
+  "description": "A storm-and-drainage simulation for a street in Aventura Lakes, Florida. Save and compare scenarios side by side, or set a flooding-frequency target and find the minimum drain capacity that meets it.",
+  "projectType": [
+    "Simulation",
+    "Data Visualization"
+  ],
+  "projectUrl": "https://aventura-flood-lab.vercel.app",
+  "projectImage": "dkleiner16-project.png",
+  "tags": [
+    "JavaScript",
+    "Monte Carlo",
+    "SVG",
+    "Vercel"
+  ]
+}
