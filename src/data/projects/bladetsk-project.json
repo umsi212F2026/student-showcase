@@ -1,0 +1,9 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Ben Ladetsky",
+  "projectTitle": "Study Plan Lab",
+  "description": "Turn your available time into an editable study schedule and explore how timing and forgetting affect a conditional exam forecast. Track past predictions and stress-test your plan with explicit assumptions, with calendar processing and exam history kept in your browser.",
+  "projectType": ["Web App", "Simulation"],
+  "projectUrl": "https://study-plan-lab-bladetsk.steepharp7.chatgpt.site/",
+  "tags": ["JavaScript", "HTML", "CSS", "Study Planning"]
+}
