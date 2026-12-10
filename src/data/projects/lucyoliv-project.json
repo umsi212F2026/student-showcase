@@ -1,0 +1,8 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Lucy",
+  "projectTitle": "Coffee Shop Staffing Simulator",
+  "description": "Compare ten drink-making crew sizes to find the smallest crew estimated to average under five minutes from order to drink. Then test whether that crew can handle the same expected number of customers when more arrive during the lunch rush.",
+  "projectType": ["Simulation"],
+  "projectUrl": "https://lucy-coffee-staffing.onrender.com"
+}
