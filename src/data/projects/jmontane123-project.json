@@ -1,0 +1,10 @@
+{
+  "assignment": "Final Project",
+  "studentName": "jmontane123",
+  "projectTitle": "Penalty Lab",
+  "description": "Explore which combinations of shooter accuracy and goalkeeper ability meet a scoring target. Compare two teams' exact shoot-out odds and replay a possible result kick by kick.",
+  "projectType": ["Simulation", "Data Visualization"],
+  "projectUrl": "https://penalty-lab-si212.primlamb8.chatgpt.site/",
+  "projectImage": "jmontane123-project.png",
+  "tags": ["JavaScript", "Probability", "Soccer"]
+}
