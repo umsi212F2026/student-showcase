@@ -1,0 +1,9 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Eric Ye",
+  "projectTitle": "LiftLog",
+  "description": "Track strength-training workouts, reuse saved workout templates, and work toward weekly training goals. Google sign-in keeps each lifter's workouts, templates, and goals private.",
+  "projectType": ["Web App"],
+  "projectUrl": "https://si212-assignments-ericye.onrender.com",
+  "tags": ["React", "Express", "PostgreSQL", "Google OAuth"]
+}
