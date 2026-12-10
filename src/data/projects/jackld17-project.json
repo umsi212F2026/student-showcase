@@ -1,0 +1,9 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Jack Davidson",
+  "projectTitle": "StockInfo212",
+  "description": "An S&P 500 research dashboard. Compare any two stocks on one chart with a live key-metrics table, and keep a dated, price-stamped notebook of your thinking on each stock.",
+  "projectType": ["Web App", "API/Backend"],
+  "projectUrl": "https://stockinfo212.netlify.app",
+  "tags": ["JavaScript", "Netlify Functions", "Finnhub API", "TradingView"]
+}
