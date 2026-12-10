@@ -1,0 +1,18 @@
+{
+  "assignment": "Final Project",
+  "studentName": "StevenKoya",
+  "projectTitle": "Job & Internship Tracker",
+  "description": "A local workflow for evaluating job and internship postings, comparing opportunities in a ranking dashboard, and generating Markdown interview preparation reports. Combines AI-guided assessment, Python validation, and human application decisions.",
+  "projectType": [
+    "Workflow"
+  ],
+  "projectUrl": "https://stevenkoya.github.io/job-internship-tracker/",
+  "githubUrl": "https://github.com/StevenKoya/job-internship-tracker",
+  "projectImage": "stevenkoya-project.png",
+  "tags": [
+    "Python",
+    "AI workflows",
+    "BPMN",
+    "Markdown"
+  ]
+}
