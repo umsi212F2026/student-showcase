@@ -1,0 +1,10 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Ethan Hod",
+  "projectTitle": "Agent Run Explorer",
+  "description": "Research an equity ticker and watch an animated team of analysts work through the run. Replay saved cases, inspect failed runs, and check the news, prices, and evaluation evidence behind investment calls.",
+  "projectType": ["Web App", "Data Visualization"],
+  "projectUrl": "https://ethanhod05.github.io/agent-run-explorer/",
+  "githubUrl": "https://github.com/ethanhod05/agent-run-explorer",
+  "tags": ["Python", "JavaScript", "Canvas", "Vercel"]
+}
