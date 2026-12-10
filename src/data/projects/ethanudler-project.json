@@ -1,0 +1,9 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Ethan Udler",
+  "projectTitle": "Rally Notes",
+  "description": "Replay tennis points on a court, find recurring shot and target combinations in lost points, and turn them into practice drills. Try a sample match without signing in.",
+  "projectType": ["Web App"],
+  "projectUrl": "https://rally-notes.onrender.com",
+  "tags": ["React", "Node.js", "Postgres", "Google sign-in"]
+}
