@@ -1,0 +1,10 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Alex Deng",
+  "projectTitle": "Find Yourself",
+  "description": "A 12-minute quiz that shows your values, talents and passions side by side, then an AI guide that talks it through with you and suggests things to try. Built on Jinpei Yagi's book Find Your Calling.",
+  "projectType": ["Web App"],
+  "projectUrl": "https://find-your-self.vercel.app",
+  "projectImage": "dkyalex-project.png",
+  "tags": ["JavaScript", "Vercel", "Postgres", "LLM"]
+}
