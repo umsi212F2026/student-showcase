@@ -1,0 +1,16 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Jiyi",
+  "projectTitle": "Vibillion",
+  "description": "Dive through seven timed SI 212 prompts and earn more points for rarer answers. After the dive, review accepted answers and practice missed prompts at your own pace.",
+  "projectType": [
+    "Web App"
+  ],
+  "projectUrl": "https://jiyih.github.io/vibillion/",
+  "githubUrl": "https://github.com/jiyih/vibillion",
+  "tags": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ]
+}
