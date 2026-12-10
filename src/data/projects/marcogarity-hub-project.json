@@ -1,0 +1,10 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Marco",
+  "projectTitle": "Industrial Sourcing CRM",
+  "description": "Review an industrial startup shortlist in a CRM that tracks evidence, company stages, and follow-up decisions. The public site shows a synthetic sourcing run and sample independent research and grading results, and the local workspace runs the review with Ollama.",
+  "projectType": ["Web App"],
+  "projectUrl": "https://industrial-sourcing-crm.vercel.app/demo",
+  "githubUrl": "https://github.com/marcogarity-hub/industrial-sourcing-crm",
+  "tags": ["React", "TypeScript", "PostgreSQL", "Ollama"]
+}
