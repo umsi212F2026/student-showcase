@@ -1,0 +1,11 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Beckett Lee",
+  "projectTitle": "Out of Madrid",
+  "description": "Compare 22 weekend destinations by budget, group size and travel style, then explore routes and booking options from Madrid.",
+  "projectType": [
+    "Web App"
+  ],
+  "projectUrl": "https://bkyddlee.github.io/madrid-travel-planner/",
+  "githubUrl": "https://github.com/bkyddlee/madrid-travel-planner"
+}
