@@ -1,0 +1,10 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Ryan",
+  "projectTitle": "Side Trips",
+  "description": "A trip planner for friends living somewhere for a semester: mark the days you're free (from your class timetable), suggest and vote on short trips, and see budgets and booking links from your own airport. Anyone can publish their own copy from a single file.",
+  "projectType": ["Web App"],
+  "projectUrl": "https://claude.ai/artifact/CvABQpKBoicLsjddsw3FDS",
+  "githubUrl": "https://github.com/ryanbonney/side-trips",
+  "tags": ["JavaScript", "Claude Artifacts", "Claude Code"]
+}
