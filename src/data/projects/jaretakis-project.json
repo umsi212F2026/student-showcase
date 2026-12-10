@@ -1,0 +1,10 @@
+{
+  "assignment": "Final Project",
+  "studentName": "James Aretakis",
+  "projectTitle": "Sports Buddy",
+  "description": "Model-ranked NFL betting picks with simulations, risks and an explanation for each, plus analysis, saved picks and brackets across five sports, with Google sign-in.",
+  "projectType": ["Web App", "Simulation"],
+  "projectUrl": "https://sports-buddy-final.vercel.app/sports/",
+  "githubUrl": "https://github.com/Jaretakis/sports-buddy-final",
+  "tags": ["JavaScript", "Vite", "Supabase", "Postgres"]
+}
