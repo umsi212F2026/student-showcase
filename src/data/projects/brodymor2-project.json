@@ -1,0 +1,9 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Brody",
+  "projectTitle": "Cast & Catch",
+  "description": "Explore a fictional fishing lake, adjust its conditions, and see how your choices change modeled fishing outcomes.",
+  "projectType": ["Simulation", "Web App"],
+  "projectUrl": "https://brody-cast-and-catch.onrender.com/",
+  "tags": ["Simulation", "JavaScript"]
+}
