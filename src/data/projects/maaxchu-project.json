@@ -1,0 +1,9 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Max Chu",
+  "projectTitle": "Aerospace News Briefer",
+  "description": "A local workflow that turns aerospace, defense, and industrial news into a sourced daily briefing. The dashboard includes a weekly watchlist recap, article bookmarks, and major U.S. index moves alongside market coverage.",
+  "projectType": ["Workflow"],
+  "projectUrl": "https://maaxchu.github.io/aerospace-news-briefer/",
+  "githubUrl": "https://github.com/maaxchu/aerospace-news-briefer"
+}
