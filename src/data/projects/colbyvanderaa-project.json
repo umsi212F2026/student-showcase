@@ -1,0 +1,9 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Colby Vanderaa",
+  "projectTitle": "Internship Tracker",
+  "description": "Discover internships from scheduled scans and track application progress with checklists and time estimates.",
+  "projectType": ["Web App"],
+  "projectUrl": "https://si212-internship-tracker.onrender.com",
+  "tags": ["Python", "Flask", "PostgreSQL", "Render", "Neon"]
+}
