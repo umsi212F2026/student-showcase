@@ -1,0 +1,10 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Jessica Li",
+  "projectTitle": "UX Job Tracker",
+  "description": "Review product design jobs, build an explained shortlist, and match portfolio evidence to a selected role. A local workflow combines agent judgments, human review, and validated saving.",
+  "projectType": ["Workflow"],
+  "projectUrl": "https://jesslistarmoon.github.io/ux-job-tracker/",
+  "githubUrl": "https://github.com/jesslistarmoon/ux-job-tracker",
+  "tags": ["Python", "UX", "AI workflows"]
+}
