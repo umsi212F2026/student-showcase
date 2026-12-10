@@ -1,0 +1,10 @@
+{
+  "assignment": "Final Project",
+  "studentName": "JCE0823",
+  "projectTitle": "Cooking Saver",
+  "description": "Find and save recipes, then rate and review shared dishes. Cooking Saver uses community feedback to draft recipe improvements for the owner to review and summarizes recurring pros and cons in monthly reports.",
+  "projectType": ["Web App"],
+  "projectUrl": "https://cooking-saver-api-jce0823.onrender.com",
+  "githubUrl": "https://github.com/JCE0823/cooking-saver",
+  "tags": ["React", "Express", "Postgres", "Google OAuth"]
+}
