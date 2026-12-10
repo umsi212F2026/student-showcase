@@ -1,0 +1,9 @@
+{
+  "assignment": "Final Project",
+  "studentName": "praneelbasu73",
+  "projectTitle": "Trading Card Collection Simulation",
+  "description": "Explore how a rare card and less frequent trading affect the packs needed to complete a collection. Compare trading with no trading across repeated simulations.",
+  "projectType": ["Simulation"],
+  "projectUrl": "https://si212-trading-card-project.onrender.com/",
+  "tags": ["JavaScript", "Simulation"]
+}
