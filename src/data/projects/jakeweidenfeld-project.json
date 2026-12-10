@@ -1,0 +1,10 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Jake Weidenfeld",
+  "projectTitle": "WWDD Charity Golf Tournament",
+  "description": "The website for the What Would Don Do charity golf tournament, which benefits Experience Camps. For the final project, admins can now download the interest list as a CSV and copy a group's emails in one click, and the site counts down to the May 17, 2027 tournament with monthly reminder drafts for organizers.",
+  "projectType": ["Web App"],
+  "projectUrl": "https://wwdd-golf-final-project.vercel.app",
+  "projectImage": "jakeweidenfeld-ps3.jpg",
+  "tags": ["React", "Express", "Postgres", "Google OAuth", "Vercel"]
+}
