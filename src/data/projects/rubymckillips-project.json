@@ -1,0 +1,9 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Ruby",
+  "projectTitle": "Discover Travel",
+  "description": "Build a day plan in ten European cities from your semester home base. Save itineraries, stamp places on your travel map, and unlock city shirts for your traveler.",
+  "projectType": ["Web App"],
+  "projectUrl": "https://rubymckillips.github.io/discover-travel/",
+  "githubUrl": "https://github.com/rubymckillips/discover-travel"
+}
