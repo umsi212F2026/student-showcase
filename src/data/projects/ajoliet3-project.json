@@ -1,0 +1,11 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Asha Joliet",
+  "projectTitle": "Interview Prep Tracker",
+  "description": "A web app for organizing upcoming interviews, practicing interview questions, measuring answer quality against a rubric, and researching companies and roles.",
+  "projectType": ["Web App", "API/Backend"],
+  "projectUrl": "https://interview-prep-tracker-final.onrender.com",
+  "githubUrl": "https://github.com/ajoliet3/interview-prep-tracker-final",
+  "tags": ["React", "Express", "SQLite"],
+  "reflections": "I extended my interview preparation tracker with an answer-quality rubric and a company research workspace so preparation can move from general practice to role-specific readiness."
+}
