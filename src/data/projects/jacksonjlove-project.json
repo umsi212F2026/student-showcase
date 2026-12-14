@@ -1,0 +1,8 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Jackson Love",
+  "projectTitle": "AI, Jobs, and Economic Output",
+  "description": "Explore how AI adoption and job replacement affect employment and output over ten years. Compare scenarios side by side or scan an interactive map for settings where output rises while employment falls.",
+  "projectType": ["Simulation", "Data Visualization"],
+  "projectUrl": "https://ai-jobs-economic-output-si212.jacksonjlove1.chatgpt.site"
+}
