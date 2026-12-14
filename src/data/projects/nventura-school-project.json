@@ -1,0 +1,18 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Nick",
+  "projectTitle": "Low-Waste Grocery Planner",
+  "description": "A local workflow that plans meals around confirmed leftovers, researches estimated grocery prices, and compares whole-package combinations within a budget. The report explains the human decisions, agent research and Python optimizer.",
+  "projectType": [
+    "Workflow"
+  ],
+  "projectUrl": "https://nventura-school.github.io/low-waste-grocery-planner/",
+  "githubUrl": "https://github.com/nventura-school/low-waste-grocery-planner",
+  "projectImage": "nventura-school-project.png",
+  "tags": [
+    "Python",
+    "BPMN",
+    "AI Workflow",
+    "Budget Planning"
+  ]
+}
