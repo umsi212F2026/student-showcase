@@ -1,0 +1,10 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Phuc Dinh",
+  "projectTitle": "Dancero",
+  "description": "Map dance formations and rehearse them in sync with music. Choreographers arrange dancers and set movement timing; dancers open a shared link and highlight themselves or a subgroup to follow each transition.",
+  "projectType": ["Web App"],
+  "projectUrl": "https://funktion-formation-studio.jamesdinh1.chatgpt.site/view/18d8f288-46c6-4055-a448-d7839a3b631d",
+  "projectImage": "phucdinh-create-project.jpg",
+  "tags": ["React", "TypeScript", "Supabase", "Dance"]
+}
