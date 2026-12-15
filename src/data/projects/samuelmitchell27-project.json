@@ -1,0 +1,9 @@
+{
+  "assignment": "Final Project",
+  "studentName": "Sam Mitchell",
+  "projectTitle": "Fantasy Football Agent",
+  "description": "A fantasy football draft assistant with Sleeper league integration, mock drafts, and draft recommendations. Save and restore draft progress across devices.",
+  "projectType": ["Web App", "Simulation"],
+  "projectUrl": "https://fantasy-draft-mitcsam.onrender.com",
+  "tags": ["React", "Sleeper API"]
+}
